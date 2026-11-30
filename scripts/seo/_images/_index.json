@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-23T08:57:38.921Z",
+  "builtAt": "2026-11-30T09:48:13.254Z",
   "source": "wikimedia-commons",
   "focus": {
     "ai-auto-adjust": {
@@ -19,7 +19,7 @@
     },
     "scale-solo-team": {
       "name": "Scale for solo to small team",
-      "count": 9,
+      "count": 12,
       "file": "scale-solo-team.json"
     },
     "recovery-aware": {
