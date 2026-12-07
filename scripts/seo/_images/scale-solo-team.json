@@ -144,6 +144,20 @@
     },
     {
       "query": "trainer with clients",
+      "title": "Traineras ena badía de Sanander",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Traineras_ena_bad%C3%ADa_de_Sanander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Traineras_ena_bad%C3%ADa_de_Sanander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1600,
+      "height": 1037,
+      "creator": "Papelería El Escritorio (Santander)",
+      "license": "Public domain",
+      "license_url": null,
+      "needs_attribution": false,
+      "attribution": "Papelería El Escritorio (Santander) / Wikimedia Commons (Public domain)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Traineras_ena_bad%C3%ADa_de_Sanander.jpg"
+    },
+    {
+      "query": "trainer with clients",
       "title": "Trainera ena badía de Sanander",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Trainera_ena_bad%C3%ADa_de_Sanander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "full_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Trainera_ena_bad%C3%ADa_de_Sanander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -155,20 +169,6 @@
       "needs_attribution": false,
       "attribution": "Colección José Antonio Torcida / Wikimedia Commons (Public domain)",
       "source_page": "https://commons.wikimedia.org/wiki/File:Trainera_ena_bad%C3%ADa_de_Sanander.jpg"
-    },
-    {
-      "query": "trainer with clients",
-      "title": "Calle Trainera VLC rótulo",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Calle_Trainera_VLC_r%C3%B3tulo.JPG/1920px-Calle_Trainera_VLC_r%C3%B3tulo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "full_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Calle_Trainera_VLC_r%C3%B3tulo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1600,
-      "height": 1200,
-      "creator": "B25es",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "needs_attribution": true,
-      "attribution": "Photo: B25es / Wikimedia Commons — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Calle_Trainera_VLC_r%C3%B3tulo.JPG"
     }
   ]
 }
