@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-07T09:45:11.614Z",
+  "builtAt": "2026-12-14T15:33:51.061Z",
   "source": "wikimedia-commons",
   "focus": {
     "ai-auto-adjust": {
@@ -9,7 +9,7 @@
     },
     "gym-operations": {
       "name": "Gym / franchise operations",
-      "count": 12,
+      "count": 9,
       "file": "gym-operations.json"
     },
     "nutrition-flexibility": {
@@ -19,7 +19,7 @@
     },
     "scale-solo-team": {
       "name": "Scale for solo to small team",
-      "count": 12,
+      "count": 3,
       "file": "scale-solo-team.json"
     },
     "recovery-aware": {
