@@ -1,0 +1,29 @@
+# Outside-in uptime check of the public Trainzilla sites.
+#
+# GitHub may start scheduled jobs late. UPTIME_PING_URL (repo secret, a healthchecks.io ping address) covers that: if
+# pings stop arriving, healthchecks.io alerts on its own. Without the secret, GitHub emails on a failed run.
+name: Uptime
+
+on:
+  schedule:
+    - cron: '3-59/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: uptime
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node scripts/uptime/check.mjs
+        env:
+          UPTIME_PING_URL: ${{ secrets.UPTIME_PING_URL }}
