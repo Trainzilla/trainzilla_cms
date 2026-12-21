@@ -1,4 +1,4 @@
-# CMS content snapshot — 2026-12-14
+# CMS content snapshot — 2026-12-21
 
 Source: https://cms.trainzilla.in (published only). Regenerate with `node scripts/seo/fetch-cms-state.mjs scripts/seo/_snapshot`.
 
