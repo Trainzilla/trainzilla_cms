@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-14T15:33:51.061Z",
+  "builtAt": "2026-12-21T07:12:14.076Z",
   "source": "wikimedia-commons",
   "focus": {
     "ai-auto-adjust": {
@@ -14,12 +14,12 @@
     },
     "nutrition-flexibility": {
       "name": "Nutrition flexibility",
-      "count": 12,
+      "count": 1,
       "file": "nutrition-flexibility.json"
     },
     "scale-solo-team": {
       "name": "Scale for solo to small team",
-      "count": 3,
+      "count": 1,
       "file": "scale-solo-team.json"
     },
     "recovery-aware": {
